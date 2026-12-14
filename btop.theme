@@ -1,92 +1,70 @@
-# Ghostwire — btop theme
-# Generated to match ghostwire/colors.toml (teal/cyan + purple on near-black)
+# Ghostwire — Instrument-Panel btop Theme (Signature Cyan -> Electric Blue -> Brand Violet -> Crimson)
 
-# Main background, empty for terminal default, need not be a full hex value
 theme[main_bg]="#08090d"
-
-# Main text color
 theme[main_fg]="#c8d2e6"
-
-# Title color for boxes
 theme[title]="#e8f7f4"
-
-# Highlight color for keyboard shortcuts
 theme[hi_fg]="#50dcc8"
+theme[selected_bg]="#1b2840"
+theme[selected_fg]="#78f0e0"
+theme[inactive_fg]="#6e7c96"
+theme[graph_text]="#a8b6d0"
+theme[meter_bg]="#141924"
+theme[proc_misc]="#7d8ba6"
 
-# Background color of selected item
-theme[selected_bg]="#1c2740"
+# Box outlines — disciplined Ghostwire instrument panel
+theme[cpu_box]="#50dcc8"
+theme[mem_box]="#4eb8e0"
+theme[net_box]="#9e72e2"
+theme[proc_box]="#e05a68"
+theme[div_line]="#1d2434"
 
-# Foreground color of selected item
-theme[selected_fg]="#e8f7f4"
+# Temperature graph: Ok Green -> Amber Read -> Crimson Alert
+theme[temp_start]="#50c882"
+theme[temp_mid]="#dcb84c"
+theme[temp_end]="#e05a68"
 
-# Color of inactive/disabled text
-theme[inactive_fg]="#3a4250"
+# CPU graph: Signature Cyan -> Brand Violet -> Crimson Peak
+theme[cpu_start]="#50dcc8"
+theme[cpu_mid]="#9e72e2"
+theme[cpu_end]="#e05a68"
 
-# Color of text appearing on top of graphs, i.e uptime and current network speeds
-theme[graph_text]="#c8d2e6"
+# Memory / Disk meters
+theme[free_start]="#2d4c5c"
+theme[free_mid]="#50dcc8"
+theme[free_end]="#78f0e0"
 
-# Background color of the percentage meters
-theme[meter_bg]="#1c2740"
+theme[cached_start]="#2a4768"
+theme[cached_mid]="#4eb8e0"
+theme[cached_end]="#7ad0f2"
 
-# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
-theme[proc_misc]="#3fc4de"
+theme[available_start]="#50c882"
+theme[available_mid]="#dcb84c"
+theme[available_end]="#dc8446"
 
-# Cpu box outline color
-theme[cpu_box]="#9664dc"
+theme[used_start]="#4eb8e0"
+theme[used_mid]="#9e72e2"
+theme[used_end]="#e05a68"
 
-# Memory/disk box outline color
-theme[mem_box]="#50dcc8"
-
-# Net up/down box outline color
-theme[net_box]="#3fc4de"
-
-# Processes box outline color
-theme[proc_box]="#dcb43c"
-
-# Box divider line and small boxes line color
-theme[div_line]="#1a2233"
-
-# Temperature graph colors
-theme[temp_start]="#50c878"
-theme[temp_mid]="#dcb43c"
-theme[temp_end]="#dc5050"
-
-# CPU graph colors
-theme[cpu_start]="#50c878"
-theme[cpu_mid]="#dcb43c"
-theme[cpu_end]="#dc5050"
-
-# Mem/Disk free meter
-theme[free_start]="#3a4250"
-theme[free_mid]=""
-theme[free_end]="#50dcc8"
-
-# Mem/Disk cached meter
-theme[cached_start]="#3a4250"
-theme[cached_mid]=""
-theme[cached_end]="#3fc4de"
-
-# Mem/Disk available meter
-theme[available_start]="#3a4250"
-theme[available_mid]=""
-theme[available_end]="#dcb43c"
-
-# Mem/Disk used meter
-theme[used_start]="#3a4250"
-theme[used_mid]=""
-theme[used_end]="#50c878"
-
-# Download graph colors
-theme[download_start]="#3a4250"
-theme[download_mid]="#3fc4de"
+# Network graphs
+theme[download_start]="#2d5f66"
+theme[download_mid]="#4eb8e0"
 theme[download_end]="#50dcc8"
 
-# Upload graph colors
-theme[upload_start]="#3a4250"
-theme[upload_mid]="#9664dc"
-theme[upload_end]="#b98ae8"
+theme[upload_start]="#543885"
+theme[upload_mid]="#9e72e2"
+theme[upload_end]="#bc96f5"
 
-# Process box color gradient for threads, mem and cpu usage
+# Process gradient
 theme[process_start]="#50dcc8"
-theme[process_mid]="#3fc4de"
-theme[process_end]="#9664dc"
+theme[process_mid]="#4eb8e0"
+theme[process_end]="#9e72e2"
+
+# Spectrum shades
+theme[gradient_color_0]="#08090d"
+theme[gradient_color_1]="#141924"
+theme[gradient_color_2]="#1b2840"
+theme[gradient_color_3]="#3a5275"
+theme[gradient_color_4]="#4eb8e0"
+theme[gradient_color_5]="#50dcc8"
+theme[gradient_color_6]="#a8b6d0"
+theme[gradient_color_7]="#e8f7f4"
